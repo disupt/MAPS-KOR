@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Maps Explorer (Korea)",
+  "description": "Explore places in Korea using Gemini and the Google Maps API. Ask Gemini to find you interesting places and more.",
+  "requestFramePermissions": []
+}
